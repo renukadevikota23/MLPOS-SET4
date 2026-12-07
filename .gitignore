@@ -1,0 +1,11 @@
+@'
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.prefect/
+artifacts/
+mlruns/
+mlflow.db*
+'@ | Set-Content -Encoding utf8 .gitignore
